@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mizcot</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <div class="flex flex-col ">
+        <div class="bg-gray-600 w-full text-white">
+            <div class="flex flex-row items-center">
+                <div class="img"> <!-- Imagen -->
+                    <img class="w-20 m-5" src="img/logo.png" alt="">
+                </div>
+                <h1 class="font-bold font-md mx-5" >Mizcot</h1> <!-- Titulo -->
+                <div class="grid grid-cols-4 w-full items-center justify-center content-center justify-items-center">
+                    <!-- Navbar -->
+                    <a href="">Inicio</a>
+                    <a href="">Servicios</a>
+                    <a href="">Productos</a>
+                    <a href="">Contactos</a>
+                </div>
+            </div>
+        </div>
+        <div class="landing bg-amber-600 "> <!-- Seccion 1 -->
+            <div class="grid grid-cols-2 items-center justify-items-center h-200 w-full">
+                <img class="w-md" src="img/btc.png" alt="">
+                <div>
+                    <h3>Adquiere bitcoin a bajo precio</h3>
+                    <h3>Con nosotros :)</h3>
+                    <button type="button" class="bg-amber-500 p-2 rounded-lg w-full" >Adquirir ya</button>
+                </div>
+            </div>
+        </div>
+        <div class="bg-amber-200 p-20"> <!-- Seccion 2 -->
+            <div class="grid grid-cols-2 justify-items-center">
+                <img class="w-md" src="img/chart.png" alt="">
+                <div>
+                    <h1>Porque nosotros?</h1>
+                    <br>
+                    <h3>Tenemos las tasas de intereses más bajos del mundo</h3>
+                    <button type="button" class="bg-amber-500 p-2 rounded-lg w-full" >Adquirir ya</button>
+                </div>
+            </div>
+        </div>
+        <div class="bg-amber-100 p-20"> <!-- Tablas con información -->
+            <h1 class="text-center">Indices de Comisiones</h1>
+            <div class="text-white">
+                <table class="items-center w-full items-center justify-items-center">
+                    <tr class="bg-gray-500/80 text-center">
+                        <th>Plataforma</th>
+                        <th>Comisión</th>
+                    </tr>
+                    <tr class="bg-gray-500 text-center">
+                        <td>Binance</td>
+                        <td>0.1%</td>
+                    </tr>
+                    <tr class="bg-gray-500/80 text-center">
+                        <td>Kraken</td>
+                        <td>0.16%</td>
+                    </tr>
+                    <tr class="bg-gray-500 text-center">
+                        <td>Coinbase</td>
+                        <td>1.49%</td>
+                    </tr>
+                    <tr class="bg-red-700 text-center">
+                        <td>Mizcot</td>
+                        <td>0.092%</td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+        <div class="items-center justify-center justify-items-center w-full p-5"> <!-- Newsletter -->
+            <h1>Suscribete a nuestro Newsletter</h1>
+            <div>
+                <input type="text" placeholder="Nombre" class="p-5 mx-5" name="" id="">
+                <input type="text" placeholder="Correo" class="p-5 mx-5" name="" id="">
+                <button type="button" class="bg-red-800 rounded-lg p-5" onclick="alert('Zona en construcción :/')" >Suscribirse</button> <!-- Botón con funcionalidad -->
+            </div>
+        </div>
+        <div class="bg-gray-700 text-white">
+            <div class="grid grid-cols-3 w-full items-center justify-center content-center justify-items-center">
+                <div class="img">
+                    <img class="w-20 m-5" src="img/logo.png" alt="">
+                    <div class="flex flex-cols">
+                        <!-- Contactos -->
+                        <a href="" class="mx-2"><img src="img/r1.svg" alt=""></a>
+                        <a href="" class="mb-5"><img src="img/r2.svg" alt=""></a>
+                    </div>
+                </div>
+                <div>
+                    <h1>Información de Contacto</h1>
+                    <div class="grid grid-rows">
+                        <!-- Enlaces -->
+                        <a href="https://www.facebook.com/">Facebook</a>
+                        <a href="https://mail.google.com/mail/u/1/#inbox">Gmail</a>
+                        <a href="https://web.whatsapp.com/">Whatsapp</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- No me gusto el diseño de abajo pero igual lo guarde -->
+
+    <!--<header class="header">
+        <div class="menu container">
+            <a href="#" class="logo">
+                <img src="img/logo.svg" alt="">
+            </a>
+                <input type="checkbox" id="menu">
+                <label for="menu">
+                    <img src="img/menu.svg" alt="" class="menu-icono">
+                </label>
+                <nav class="navbar">
+                    <ul>
+                        <li>
+                            <a href="#">Inicio</a>
+                            <a href="#">Servicios</a>
+                            <a href="#">Productos</a>
+                            <a href="#">Contactos</a>
+                        </li>
+                    </ul>
+                </nav>
+                <div class="sociales-1">
+                    <a href="#">
+                        <img src="img/r1.svg" alt="">
+                    <a href="#">
+                        <img src="img/r2.svg" alt="">
+                    <a href="#">
+                        <img src="img/r3.svg" alt="">
+                </div>
+        </div>
+        <div class="header-content container">
+            <div class="header-txt">
+                <h1>Limonada 3DM</h1>
+                <p>
+                    La limonada nos ayuda a mantenernos hidratados y nos aporta vitaminca c#.
+                </p>
+                <a href="#" class="btn-1">Informacion</a>
+            </div>
+            <div class="header-img">
+                <img src="img/header.png" alt="">
+            </div>
+        </div>
+    </header>-->
+    <!--<section class="about">
+        <div class="about-content container">
+            <img src="img/ab1.png" class="in1" alt="">
+            <img src="img/ab2.png" class="in2" alt="">
+            <img src="img/ab3.png" class="in3" alt="">
+            <h2>Informacion nutrimental</h2>
+            <p>
+                Informacion nutricional para 1 vaso (240g); 96kcal Calorias; 0g Grasas; 24g Carbohidratos; 0.2g Proteinas
+            </p>
+        </div>
+    </section>
+    <main class="contact container">
+        <div class="contact-table">
+            <span>Ingredientes</span>
+            <h3>Nutrimentos</h3>
+            <table class="ingredientes">
+                <tr>
+                    <th>Ingrediente</th>
+                    <th>Valor grr</th>
+                    <th>Valor gr</th>
+                </tr>
+                    <td>Azucar</td>
+                    <td>0%</td>
+                    <td>0 gr</td>
+            </table>
+        </div>
+    </main>-->
+</body>
+</html>
